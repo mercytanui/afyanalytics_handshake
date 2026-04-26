@@ -1,0 +1,8 @@
+{
+  "access_token": "zP9OpnZjbs16sVOeyXF4CK8H4ZtB95zy7owCDeLKwBghalALuOKdENgY3C7vnoiQ.MTc3NzIxODY0Nw==",
+  "refresh_token": "sG1GyGsOYaueDYB3pfKNzKWYfyPBaCj86XHe0IZgwVJTVvBKlXqGcbg5lgm6FlgU.MTc3NzIxODY0Nw==",
+  "token_type": "Bearer",
+  "expires_at": "2026-04-27T00:50:47+03:00",
+  "expires_in_seconds": 21600,
+  "platform_name": "Test Platform v2"
+}
